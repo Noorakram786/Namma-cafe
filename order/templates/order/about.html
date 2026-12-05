@@ -1,0 +1,9 @@
+{% extends "order/base.html" %}
+
+{% block title %}About | {{ block.super }}  {% endblock %}
+
+{% block content %}
+<P>Welcome to Namma cafe! We are open from {{ hours|join:","}}, every day of the week.</P>
+<P>We serve the best south indian food in town.</p>
+
+{% endblock %}
