@@ -3,7 +3,7 @@
 {% block title %}Dish | {{ block.super }}{% endblock %}
 
 {% block content %}
-<h1>{{dish.name}}</h1>
-<p class="muted">price: Rs {{ dish.price|floatformat:2}}</p>
-<p> {{dish.about}}</p>
+<h1>{{ dish.name }}</h1>
+<p class="muted">Price: Rs {{ dish.price|floatformat:2 }}</p>
+<p> {{dish.about }}</p>
 {% endblock %}

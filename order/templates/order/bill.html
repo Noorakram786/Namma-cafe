@@ -1,9 +1,9 @@
 {% extends "order/base.html" %}
 
-{% block title %}bill| {{ block.super }}  {% endblock %}
+{% block title %}Bill | {{ block.super }}{% endblock %}
 
 {% block content %}
 <h1>Bill</h1>
-<P>{{ dish.name }}: {{ qty }} * Rs {{ dish.price }} = Rs {{ total }}</P>
-<P>Your total bill is Rs {{ total }}. Thank you for dining with us</p>
+<p>{{ dish.name }}: {{ qty }} x Rs {{ dish.price }} = Rs {{ total }}</p>
+<p>Your total bill is Rs {{ total }}. Thank you for dining with us!</p>
 {% endblock %}
